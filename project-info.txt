@@ -1,0 +1,7 @@
+git
+kubernetes
+linux
+ci/cd
+aws
+
+
